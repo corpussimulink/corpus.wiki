@@ -6,6 +6,13 @@ To enable anonymous review, we uploaded the corpus in a Google Drive: https://dr
 
 If accepted, we will use the permanent URL of the corpus in the paper.
 
+## Metrics Tool
+
+Download: https://drive.google.com/open?id=0ByjpWd4Nz7vtNlpaRkpPaUlQOUE 
+
+After unzipping, please run the `analyze_complexity.go()` method in the `slsf` folder. 
+Requires Matlab R2017a.
+
 ## Models used for correlation analysis
 
 Followings are the models we used in the correlation analysis. Data format: 'group; model_name'
