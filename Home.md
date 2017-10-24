@@ -1,8 +1,14 @@
 #  Curated Collection of Simulink Models for Model-based Empirical Studies
 
+## Corpus Installation
+
+To enable anonymous review, we uploaded the corpus in a Google Drive: https://drive.google.com/open?id=0ByjpWd4Nz7vtd0M1THRaRmF4c1k 
+
+If accepted, we will use the permanent URL of the corpus in the paper.
+
 ## Models used for correlation analysis
 
-Data format: 'group; model_name'
+Followings are the models we used in the correlation analysis. Data format: 'group; model_name'
 
 `'t; sldemo_fuelsys'`
 `'t; sldemo_auto_climatecontrol'`
