@@ -2,9 +2,7 @@
 
 ## Corpus Installation
 
-To enable anonymous review, we uploaded the corpus in a Google Drive: https://drive.google.com/open?id=0ByjpWd4Nz7vtd0M1THRaRmF4c1k 
-
-If accepted, we will use the permanent URL of the corpus in the paper.
+Simulink models and their meta information is available through Google Drive: https://drive.google.com/open?id=0ByjpWd4Nz7vtd0M1THRaRmF4c1k 
 
 ## Metrics Tool
 
