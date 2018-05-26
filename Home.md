@@ -2,7 +2,7 @@
 
 ## Corpus Installation
 
-Simulink models and their meta information is available through Google Drive: https://drive.google.com/open?id=0ByjpWd4Nz7vtd0M1THRaRmF4c1k 
+Simulink models and their meta information are available through Google Drive: https://drive.google.com/open?id=0ByjpWd4Nz7vtd0M1THRaRmF4c1k 
 
 ## Metrics Tool
 
